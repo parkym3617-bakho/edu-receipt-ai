@@ -1,0 +1,7 @@
+{
+  "name": "EduReceipt AI - 교사 영수증 관리 시스템",
+  "description": "교사들의 번거로운 영수증 행정 처리를 돕는 AI 기반 관리 도구입니다. 영수증 사진을 찍어 올리면 AI가 자동으로 내역을 분류하고 정리해 줍니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
